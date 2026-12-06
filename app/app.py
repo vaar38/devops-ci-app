@@ -12,6 +12,7 @@ def create_app():
         """Возвращает состояние приложения."""
         return jsonify(status="ok")
 
+
     @application.get("/")
     def index():
         """Возвращает сведения о службе."""
